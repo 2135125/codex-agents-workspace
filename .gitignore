@@ -1,0 +1,16 @@
+# OS
+Thumbs.db
+.DS_Store"
+
+# Codex generated
+outputs/
+work/
+
+# Editor
+.vscode/
+*.suo
+*.sln.docstates
+
+# Misc
+*.log
+.env
